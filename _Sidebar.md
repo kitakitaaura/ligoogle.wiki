@@ -1,1 +1,1 @@
-LiGoogle © 2021 by Arjun Jakkipally is licensed under Attribution-NonCommercial-ShareAlike 4.0 International 
+LiGoogle © 2021 by Arjun Jakkipally is licensed under Apache License 2.0
